@@ -37,3 +37,7 @@ We collaborate with academic labs, biotech startups, and pharmaceutical companie
 
 *   **Email:** [info@insilicodynamics.com](mailto:info@insilicodynamics.com)
 *   **GitHub Portfolio:** [InSilicoDynamics](https://github.com/InSilicoDynamics)
+
+---
+
+[inSilico Dynamics: Website](https://insilico-dynamics.com/)
